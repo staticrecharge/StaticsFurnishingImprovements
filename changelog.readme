@@ -1,3 +1,6 @@
+1.1.1
+  - Updated to reflect changes in LibStatic
+
 1.1.0
   - Adjusted how the vault stats window is shown and hidden
   - Added a setting to auto show the vault stats window at the vault

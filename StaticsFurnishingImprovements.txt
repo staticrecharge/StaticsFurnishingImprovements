@@ -4,7 +4,7 @@
 ## AddOnVersion: 111
 ## APIVersion: 101051
 ## SavedVariables: StaticsFurnishingImprovementsWideVars
-## DependsOn: LibStatic>=300 LibAddonMenu-2.0>=41 LibCustomMenu>=730
+## DependsOn: LibStatic>=300 LibAddonMenu-2.0>=43 LibCustomMenu>=730
 ## Description: Adds functionality to the in game furnishing menus and placement UI
 ## IsLibrary: false
 
