@@ -254,7 +254,7 @@ function Settings.CreateSettingsPanel()
     tooltip = "Turns on extra messages for the purposes of debugging. Not intended for normal use. Must have chat messages enabled.",
     width = "half",
 		default = SFI.Defaults.debugEnabled,
-		disabled = disabled = function() return not SFI.SV.chatEnabled end,
+		disabled = function() return not SFI.SV.chatEnabled end,
 	}
 
 	local function LAMPanelCreated(panel)

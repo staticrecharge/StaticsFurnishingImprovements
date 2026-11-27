@@ -315,7 +315,7 @@ Inputs:				initial                             - true if this is the first load 
 Outputs:			None
 Description:	If first load clears the Queue.
 ------------------------------------------------------------------------------------------------]]--
-function Queue.OnPlayerActivated(initial)
+function Queue.OnPlayerActivated(eventCode, initial)
   if initial then
     SFI.SV.Queue = {}
   end

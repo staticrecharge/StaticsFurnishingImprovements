@@ -124,14 +124,14 @@ function SFI.Initialize()
 	SFI.Chat = LS.ChatNew(Options)
 
 	-- Module Initialization
-	SFI.Settings:Initialize(self)
+	SFI.Settings.Initialize()
 	if SFI.SV.queueEnabled then
-		SFI.Queue:Initialize(self)
+		SFI.Queue.Initialize()
 	else
 		SFI.Queue = nil
 	end
 	if SFI.SV.vaultStatsEnabled then
-		SFI.VaultStats:Initialize(self)
+		SFI.VaultStats.Initialize()
 	else
 		SFI.VaultStats = nil
 	end
